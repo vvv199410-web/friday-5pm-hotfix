@@ -1,14 +1,14 @@
 """Friday 5 PM Hotfix: the sharpest one-liner, to /output/entry.txt.
 
-The line (Gemini round 2): a 5 PM hotfix isn't reckless — it's a
-surprise weekend hackathon for whoever is on call.
+The line (Gemini round 3): who needs skydiving when a Friday 5pm
+hotfix straight to prod gives the same rush?
 """
 
 import os
 
-# Round 2: the reframe lands on the on-call engineer; keep it dry.
+# Round 3: the skydiving comparison lands on the deploy; keep it dry.
 ENTRY = (
-    "A 5 PM hotfix isn't reckless—it's a surprise weekend hackathon for whoever is on call."
+    "Who needs skydiving when you can deploy a Friday 5pm hotfix straight to prod?"
 )
 
 
@@ -16,7 +16,7 @@ def validate(text):
     """The gate: UTF-8 text of 1 to 100 characters, not only whitespace."""
     assert 1 <= len(text) <= 100, f"entry is {len(text)} characters"
     assert text.strip(), "entry must not be only whitespace"
-    assert "on call" in text, "the on-call engineer inherits the weekend"
+    assert "skydiving" in text, "the adrenaline comparison carries the line"
 
 
 # Written verbatim: the line doubles as a commit subject.
