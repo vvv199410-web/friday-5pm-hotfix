@@ -6,6 +6,7 @@ prod in try/catch, label it Monday's problem, sprint to the elevator.
 
 import os
 
+# Second pass: the brace comment carries the joke; the elevator is the exit.
 ENTRY = (
     'fix: wrap prod in try/catch { /* Monday\'s problem */ } and sprint to the elevator'
 )
