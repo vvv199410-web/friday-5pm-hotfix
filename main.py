@@ -19,6 +19,7 @@ def validate(text):
     assert "on call" in text, "the on-call engineer inherits the weekend"
 
 
+# Written verbatim: the line doubles as a commit subject.
 def main():
     validate(ENTRY)
     os.makedirs("/output", exist_ok=True)
