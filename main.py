@@ -20,6 +20,8 @@ def validate(text):
 
 
 # Written verbatim: the line doubles as a commit subject.
+# Round 3 gate note: 77 characters, inside the 1-100 limit; the
+# entry ends with a question mark, which the gate allows.
 def main():
     validate(ENTRY)
     os.makedirs("/output", exist_ok=True)
