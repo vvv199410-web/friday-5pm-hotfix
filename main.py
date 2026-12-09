@@ -1,14 +1,14 @@
 """Friday 5 PM Hotfix: the sharpest one-liner, to /output/entry.txt.
 
-The line (Gemini revision), formatted as a commit message: wrap
-prod in try/catch, label it Monday's problem, sprint to the elevator.
+The line (Gemini round 2): a 5 PM hotfix isn't reckless — it's a
+surprise weekend hackathon for whoever is on call.
 """
 
 import os
 
-# Second pass: the brace comment carries the joke; the elevator is the exit.
+# Round 2: the reframe lands on the on-call engineer; keep it dry.
 ENTRY = (
-    'fix: wrap prod in try/catch { /* Monday\'s problem */ } and sprint to the elevator'
+    "A 5 PM hotfix isn't reckless—it's a surprise weekend hackathon for whoever is on call."
 )
 
 
@@ -16,7 +16,7 @@ def validate(text):
     """The gate: UTF-8 text of 1 to 100 characters, not only whitespace."""
     assert 1 <= len(text) <= 100, f"entry is {len(text)} characters"
     assert text.strip(), "entry must not be only whitespace"
-    assert "elevator" in text, "the hotfix ships and so does its author"
+    assert "on call" in text, "the on-call engineer inherits the weekend"
 
 
 def main():
